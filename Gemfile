@@ -11,4 +11,4 @@ gem "slim"
 gem 'webrick'
 
 gem "rackup", "~> 2.3"
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
